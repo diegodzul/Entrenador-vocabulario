@@ -5,7 +5,9 @@ vocabulario = {
     "figure out": "resolver o entender algo",
     "carry on": "continuar",
     "run out of": "quedarse sin algo",
-    "look forward to": "esperar con ansias" 
+    "look forward to": "esperar con ansias",
+    "go out": "salir", 
+    "brush up on": "recordar a hacer algo que no habias hecho o habias olvidado",
 } # en toda esta seccion de vocabulario sirve con una analogia de ¨valor¨ y ¨clave¨ es decir para cada clave(phrasal verb) que se le de se ortorgara un valor ¨respuesta¨
 
 print("=== ENTRENADOR DE PHRASAL VERBS ===")
